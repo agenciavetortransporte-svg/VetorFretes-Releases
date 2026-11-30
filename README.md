@@ -6,16 +6,14 @@ Abra **VetorFretes-Instalar.exe** com internet. O instalador prepara o aplicativ
 
 ## Primeiro acesso
 
-O aplicativo abre um guia curto pelas próprias abas.
-
 1. Cole a chave de API do Claude para liberar o QR Code.
-2. No WhatsApp do celular, vá a **Aparelhos conectados → Conectar um aparelho** e escaneie o código.
-3. Veja as cargas do dia e escolha os grupos que devem receber cargas.
-4. Conheça **Conversas** e entre na sua conta da **Fretebras**.
-5. Se quiser consultar o portal **Piracanjuba**, salve o acesso nessa aba. As ofertas aparecem na própria aba.
+2. No WhatsApp do celular, vá a **Aparelhos conectados → Conectar um aparelho** e escaneie o código. Quando o vínculo for confirmado, clique em **Ver minhas cargas**.
+3. Siga o controle destacado em cada prática. O guia explica a função e libera **Próximo** depois da ação.
+4. Veja como filtrar e cadastrar cargas, configurar os destinos de envio, alternar as visualizações de Conversas e copiar grades na Fretebras.
+5. Localize o acesso opcional ao Piracanjuba e as abas dos serviços locais. As ofertas da Piracanjuba aparecem na própria aba.
 
 ## Quem já usa
 
-Abra pelo atalho **VetorFretes** no menu Iniciar. O aplicativo verifica a versão disponível ao abrir e preserva as configurações, a chave do Claude e o vínculo do WhatsApp. Em **WhatsApp → Guia de uso**, você pode rever as funções.
+Abra pelo atalho **VetorFretes** no menu Iniciar. O aplicativo verifica a versão disponível ao abrir e preserva as configurações, a chave do Claude e o vínculo do WhatsApp. Use **Guia de uso** no topo da janela para rever as práticas.
 
 [Ver versões publicadas](https://github.com/agenciavetortransporte-svg/VetorFretes-Releases/releases)
